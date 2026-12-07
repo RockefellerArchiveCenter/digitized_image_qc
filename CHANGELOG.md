@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.2.8](https://github.com/RockefellerArchiveCenter/digitized_image_qc/compare/v1.2.7...v1.2.8) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([e3476a4](https://github.com/RockefellerArchiveCenter/digitized_image_qc/commit/e3476a4b60dc70ad228ccf5178524b4d85ed2a4e))
+* **deps:** Scheduled dependency updates ([e3476a4](https://github.com/RockefellerArchiveCenter/digitized_image_qc/commit/e3476a4b60dc70ad228ccf5178524b4d85ed2a4e))
+* **deps:** Scheduled dependency updates ([45b7727](https://github.com/RockefellerArchiveCenter/digitized_image_qc/commit/45b7727f9e62997ee3647a74a21cb72b5ec6c6ff))
+* **deps:** Scheduled dependency updates ([45b7727](https://github.com/RockefellerArchiveCenter/digitized_image_qc/commit/45b7727f9e62997ee3647a74a21cb72b5ec6c6ff))
+* **deps:** Scheduled dependency updates ([f6f6e3e](https://github.com/RockefellerArchiveCenter/digitized_image_qc/commit/f6f6e3e290b5e759395c29b6016c307d02fd427a))
+
 ## [1.2.7](https://github.com/RockefellerArchiveCenter/digitized_image_qc/compare/v1.2.6...v1.2.7) (2026-11-19)
 
 
