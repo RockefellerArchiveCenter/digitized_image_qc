@@ -8,29 +8,29 @@ aws-assume-role-lib==2.10.0
     # via -r requirements.in
 boltons==26.2.0
     # via archivessnake
-boto3==1.43.123
+boto3==1.44.15
     # via
     #   -r requirements.in
     #   aws-assume-role-lib
     #   django-storages
     #   moto
-botocore==1.43.123
+botocore==1.44.15
     # via
     #   boto3
     #   moto
     #   s3transfer
-certifi==2026.10.23
+certifi==2026.11.20
     # via requests
 cffi==2.1.1
     # via cryptography
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 cryptography==50.0.2
     # via
     #   moto
     #   msal
     #   pyjwt
-django==5.2.18
+django==5.2.19
     # via
     #   -r requirements.in
     #   django-datatable-view
@@ -51,7 +51,7 @@ markupsafe==3.0.4
     # via werkzeug
 more-itertools==11.2.1
     # via archivessnake
-moto==5.2.5
+moto==5.2.6
     # via -r requirements.in
 msal==1.39.0
     # via django-microsoft-authentication
@@ -67,7 +67,7 @@ python-dateutil==2.9.0.post0
     # via
     #   botocore
     #   django-datatable-view
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via
     #   archivessnake
     #   responses
@@ -86,7 +86,7 @@ s3transfer==0.19.3
     # via boto3
 six==1.17.0
     # via python-dateutil
-sqlparse==0.6.0
+sqlparse==0.6.1
     # via django
 structlog==26.1.0
     # via archivessnake
